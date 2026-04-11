@@ -154,6 +154,7 @@
 | [🌐 Gemini CLI](https://github.com/google-gemini/gemini-cli) ⚡🆕 | Google's open-source agentic coding terminal tool. One `npx` command and you have Gemini in your terminal. 80k+ stars. Somehow missing from most vibe coding lists. |
 | [📋 Spec Kit](https://github.com/github/spec-kit) 🔥🆕 | GitHub's new Spec-Driven Development toolkit. Write a spec → AI generates code, tests, and docs from it. Brings ORDER to AI coding instead of "prompt and pray." 50k+ stars and most devs have never heard of it. |
 | [🤖 Piebald Claude Code System Prompts](https://github.com/Piebald-AI/claude-code-system-prompts) 🔥 | Every single part of Claude Code's system prompt, updated within MINUTES of each release. 140+ version changelog. If you want to understand how production AI systems are actually prompted — this is gold. |
+| [📈 Toprank](https://github.com/nowork-studio/toprank) 🔥 | Open-source MIT Claude Code plugin with 9 SEO and Google Ads skills that connects Search Console, PageSpeed Insights, and the Google Ads API to ship fixes like meta rewrites, JSON-LD, bid updates, and CMS pushes. |
 | [🔮 Roo Code](https://github.com/RooVetGit/Roo-Code) 🔥 | VS Code extension similar to Cline but with multiple modes — architect, ask, code, debug. Switching modes mid-task is a game-changer nobody talks about. |
 
 ### 🚀 App Builders
