@@ -155,6 +155,7 @@
 | [📋 Spec Kit](https://github.com/github/spec-kit) 🔥🆕 | GitHub's new Spec-Driven Development toolkit. Write a spec → AI generates code, tests, and docs from it. Brings ORDER to AI coding instead of "prompt and pray." 50k+ stars and most devs have never heard of it. |
 | [🤖 Piebald Claude Code System Prompts](https://github.com/Piebald-AI/claude-code-system-prompts) 🔥 | Every single part of Claude Code's system prompt, updated within MINUTES of each release. 140+ version changelog. If you want to understand how production AI systems are actually prompted — this is gold. |
 | [🔮 Roo Code](https://github.com/RooVetGit/Roo-Code) 🔥 | VS Code extension similar to Cline but with multiple modes — architect, ask, code, debug. Switching modes mid-task is a game-changer nobody talks about. |
+| [📈 NotFair](https://github.com/nowork-studio/NotFair) 🔥 | Open-source Claude Code skills for SEO, Google Ads, and Meta Ads (~2.9k stars). Connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP — letting Claude audit ad spend, fix meta tags, generate schema, and research keywords against live data. |
 
 ### 🚀 App Builders
 
