@@ -106,6 +106,7 @@
 | [📡 Helicone](https://github.com/Helicone/helicone) | Log, monitor, and debug every LLM call your agent makes. |
 | [🧪 GPT Researcher](https://github.com/assafelovic/gpt-researcher) 🔥 | Autonomous deep research agent — plans research, scrapes, generates cited reports. Insanely useful. Most people don't know it exists. |
 | [🎭 MetaGPT](https://github.com/geekan/MetaGPT) 🔥 | Simulates a software company — product manager, architect, engineer agents all collaborating from one prompt. Unique concept with no real competition. |
+| [🧭 Orkas](https://github.com/Orkas-AI/Orkas) 🔥 | Open-source desktop AI team whose Commander coordinates specialist agents and local coding runtimes through one chat. |
 
 ### 📚 Learn Agents
 
