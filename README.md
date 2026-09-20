@@ -96,6 +96,7 @@
 
 | Tool | Description |
 |------|-------------|
+| [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose, edit and generate videos from editable plan.json timelines. |
 | [🌀 OpenAI Swarm](https://github.com/openai/swarm) | OpenAI's own lightweight multi-agent framework. Best for learning the core concepts. |
 | [📊 AgentOps](https://github.com/AgentOps-AI/agentops) | Full observability for agents. Track every action, cost, error, and LLM call. |
 | [🔌 Composio](https://github.com/ComposioHQ/composio) | 250+ pre-built integrations for agents — GitHub, Gmail, Slack, Notion. Plug in any tool instantly. |
