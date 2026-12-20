@@ -173,6 +173,7 @@
 | [🌀 Warp Terminal](https://www.warp.ai) | AI-native terminal. Ask questions, fix errors, run commands all in one place. |
 | [🧩 Pieces for Developers](https://pieces.app) | AI snippet manager that resurfaces exactly the right code at the right time. |
 | [🚄 Supermaven](https://supermaven.com) | Faster autocomplete than Copilot. 1M token context. Lower latency. |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ### 🏘️ Communities
 
