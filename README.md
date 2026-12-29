@@ -360,6 +360,7 @@ CRISPE   =  Capacity + Role + Insight + Statement + Personality + Experiment
 | [🎭 Claude Code System Prompts](https://github.com/Piebald-AI/claude-code-system-prompts) 🔥 | ⭐ 2k+ | Every part of Claude Code's real system prompt, updated within minutes of each release. The best way to learn production prompt architecture. |
 | [🌐 FlowGPT](https://flowgpt.com) | Community | Browse prompts by task and model. Community-built. |
 | [🔗 LangChain Hub](https://smith.langchain.com/hub) | Community | Prompts integrated directly with LangChain pipelines. |
+| [🎮 DSH Explore](https://dshapp.ai/templates) 🔥 | Free | Edit prompts for interactive web projects and try examples in the browser. |
 
 ### 🎓 Free Courses
 
